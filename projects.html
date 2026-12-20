@@ -138,9 +138,59 @@
   <main class="card">
     <a class="back" href="/">← back home</a>
     <h1>Projects</h1>
-    <p class="lead">A selection of open-source work, product work, and experiments — from Apache committer work to shipping AI agent capabilities and the odd hackathon.</p>
+    <p class="lead">A selection of product work, open source, and experiments — from shipping data and AI capabilities at BlueConic to Apache committer work and the odd hackathon.</p>
 
     <div class="grid">
+      <div class="proj">
+        <div class="proj-head">
+          <span class="proj-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="5.5" cy="12" r="3"/><circle cx="18.5" cy="12" r="3"/><path d="M8.5 10h7"/><path d="m13.5 8 2 2-2 2"/><path d="M15.5 14h-7"/><path d="m10.5 12-2 2 2 2"/></svg></span>
+          <h2>A2A server</h2>
+        </div>
+        <p class="proj-desc">I built BlueConic's Agent-to-Agent (A2A) server, bringing the platform to AI agents over the open A2A protocol. I also wrote the launch article and supplied the technical input for the support documentation.</p>
+        <div class="tags"><span class="tag">Product · BlueConic</span></div>
+        <div class="proj-links">
+          <a class="proj-link" href="https://www.blueconic.com/resources/the-cdp-goes-agent-to-agent" target="_blank" rel="noopener">Article →</a>
+          <a class="proj-link" href="https://support.blueconic.com/en/articles/860038-agent-to-agent-a2a-server" target="_blank" rel="noopener">Docs →</a>
+        </div>
+      </div>
+
+      <div class="proj">
+        <div class="proj-head">
+          <span class="proj-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22v-5"/><path d="M9 8V2"/><path d="M15 8V2"/><path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z"/></svg></span>
+          <h2>MCP server</h2>
+        </div>
+        <p class="proj-desc">I built and maintain BlueConic's public MCP server. It lets AI tools explore, retrieve and analyze a tenant's configuration and customer data in natural language, including agentic capabilities such as creating segments through BlueConic's Design agent.</p>
+        <div class="tags"><span class="tag">Product · BlueConic</span></div>
+        <div class="proj-links">
+          <a class="proj-link" href="https://support.blueconic.com/en/articles/415706-blueconic-model-context-protocol-mcp" target="_blank" rel="noopener">Docs →</a>
+        </div>
+      </div>
+
+      <div class="proj">
+        <div class="proj-head">
+          <span class="proj-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg></span>
+          <h2>Continuous Models</h2>
+        </div>
+        <p class="proj-desc">I built BlueConic's Continuous Models: ONNX models that run automatically when a profile loads or changes, supporting propensity modeling (likelihood to buy, churn or click) and look-alike modeling, with each model's output stored as a profile property.</p>
+        <div class="tags"><span class="tag">Product · BlueConic</span></div>
+        <div class="proj-links">
+          <a class="proj-link" href="https://support.blueconic.com/en/articles/625900-continuous-models" target="_blank" rel="noopener">Docs →</a>
+        </div>
+      </div>
+
+      <div class="proj">
+        <div class="proj-head">
+          <span class="proj-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <h2>Consent &amp; measurement</h2>
+        </div>
+        <p class="proj-desc">I built BlueConic's consent framework, which brings privacy consent together in one profile to support GDPR and CCPA/CPRA, and its outcome measurement framework, a reporting layer that combines advertising and email performance with engagement data.</p>
+        <div class="tags"><span class="tag">Product · BlueConic</span></div>
+        <div class="proj-links">
+          <a class="proj-link" href="https://support.blueconic.com/en/articles/247999-consent-management-overview" target="_blank" rel="noopener">Consent →</a>
+          <a class="proj-link" href="https://support.blueconic.com/en/articles/687647-outcome-measurement-overview" target="_blank" rel="noopener">Outcome measurement →</a>
+        </div>
+      </div>
+
       <div class="proj">
         <div class="proj-head">
           <span class="proj-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16.5 9.4 7.5 4.21"/><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg></span>
@@ -154,19 +204,6 @@
           <a class="proj-link" href="https://github.com/apache/felix-dev/tree/master/dependencymanager" target="_blank" rel="noopener">Dependency Manager →</a>
           <a class="proj-link" href="https://github.com/apache/felix-dev/tree/master/http" target="_blank" rel="noopener">HTTP →</a>
           <a class="proj-link" href="https://github.com/apache/felix-dev/tree/master/tools/maven-bundle-plugin" target="_blank" rel="noopener">Maven Bundle Plugin →</a>
-        </div>
-      </div>
-
-      <div class="proj">
-        <div class="proj-head">
-          <span class="proj-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="5.5" cy="12" r="3"/><circle cx="18.5" cy="12" r="3"/><path d="M8.5 10h7"/><path d="m13.5 8 2 2-2 2"/><path d="M15.5 14h-7"/><path d="m10.5 12-2 2 2 2"/></svg></span>
-          <h2>A2A server</h2>
-        </div>
-        <p class="proj-desc">I built BlueConic's Agent-to-Agent (A2A) server, bringing the platform to AI agents over the open A2A protocol. I also wrote the launch article and supplied the technical input for the support documentation.</p>
-        <div class="tags"><span class="tag">Product · BlueConic</span></div>
-        <div class="proj-links">
-          <a class="proj-link" href="https://www.blueconic.com/resources/the-cdp-goes-agent-to-agent" target="_blank" rel="noopener">Article →</a>
-          <a class="proj-link" href="https://support.blueconic.com/en/articles/860038-agent-to-agent-a2a-server" target="_blank" rel="noopener">Docs →</a>
         </div>
       </div>
 
@@ -198,7 +235,7 @@
           <h2>lexus-history-agent</h2>
           <span class="lang python">Python</span>
         </div>
-        <p class="proj-desc">A hackathon experiment that forecasts car maintenance from a corpus of vehicle history, driven by agentic AI.</p>
+        <p class="proj-desc">Car maintenance is usually reactive. This hackathon experiment uses agentic AI over a corpus of vehicle history to forecast what maintenance is due.</p>
         <div class="tags"><span class="tag">Hackathon · AI</span></div>
         <span class="proj-link">View on GitHub →</span>
       </a>
